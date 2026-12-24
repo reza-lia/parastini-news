@@ -1,7 +1,21 @@
 {
   "version": 1,
-  "updated": "2026-12-24T15:10:03.106Z",
+  "updated": "2026-12-24T18:10:03.279Z",
   "items": [
+    {
+      "title": "Grafana security advisory (AV26-1303)",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/grafana-security-advisory-av26-1303",
+      "source": "cccs",
+      "published": "2026-12-24T15:39:41.000Z",
+      "topic": "Vulnerability"
+    },
+    {
+      "title": "Tanium security advisory (AV26-1302)",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/tanium-security-advisory-av26-1302",
+      "source": "cccs",
+      "published": "2026-12-24T15:29:26.000Z",
+      "topic": "Vulnerability"
+    },
     {
       "title": "Pentagon turns to private sector to bolster offensive cyber capabilities",
       "url": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking",
@@ -290,25 +304,11 @@
       "topic": "Vulnerability"
     },
     {
-      "title": "Samba security advisory (AV26-1295)",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/samba-security-advisory-av26-1295",
-      "source": "cccs",
-      "published": "2026-12-22T16:30:17.000Z",
-      "topic": "Vulnerability"
-    },
-    {
       "title": "Ivanti takes ITSM cloud offline after automated attack using AI tools",
       "url": "https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429/",
       "source": "cyberscoop",
       "published": "2026-12-22T15:46:05.000Z",
       "topic": "AI"
-    },
-    {
-      "title": "Trellix security advisory (AV26-1293)",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/trellix-security-advisory-av26-1293",
-      "source": "cccs",
-      "published": "2026-12-22T14:16:57.000Z",
-      "topic": "Vulnerability"
     },
     {
       "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
