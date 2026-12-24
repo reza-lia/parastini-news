@@ -1,7 +1,21 @@
 {
   "version": 1,
-  "updated": "2026-12-24T06:10:03.028Z",
+  "updated": "2026-12-24T09:10:02.959Z",
   "items": [
+    {
+      "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
+      "url": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
+      "source": "securityweek",
+      "published": "2026-12-24T08:59:53.000Z",
+      "topic": "News"
+    },
+    {
+      "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
+      "url": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
+      "source": "securityweek",
+      "published": "2026-12-24T06:29:15.000Z",
+      "topic": "Vulnerability"
+    },
     {
       "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
       "url": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
@@ -281,20 +295,6 @@
       "source": "securityweek",
       "published": "2026-12-22T13:47:29.000Z",
       "topic": "Vulnerability"
-    },
-    {
-      "title": "Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks",
-      "url": "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/",
-      "source": "securityweek",
-      "published": "2026-12-22T13:33:46.000Z",
-      "topic": "News"
-    },
-    {
-      "title": "1 Million Email Addresses Exposed in Nestle Data Breach",
-      "url": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/",
-      "source": "securityweek",
-      "published": "2026-12-22T12:26:58.000Z",
-      "topic": "Breach"
     },
     {
       "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
