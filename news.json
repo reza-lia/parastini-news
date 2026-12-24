@@ -1,7 +1,49 @@
 {
   "version": 1,
-  "updated": "2026-12-24T12:10:02.981Z",
+  "updated": "2026-12-24T15:10:03.106Z",
   "items": [
+    {
+      "title": "Pentagon turns to private sector to bolster offensive cyber capabilities",
+      "url": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking",
+      "source": "therecord",
+      "published": "2026-12-24T15:00:00.000Z",
+      "topic": "News"
+    },
+    {
+      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+      "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+      "source": "bleepingcomputer",
+      "published": "2026-12-24T14:00:43.000Z",
+      "topic": "Breach"
+    },
+    {
+      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+      "source": "bleepingcomputer",
+      "published": "2026-12-24T13:02:50.000Z",
+      "topic": "Vulnerability"
+    },
+    {
+      "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
+      "url": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
+      "source": "securityweek",
+      "published": "2026-12-24T12:34:14.000Z",
+      "topic": "Vulnerability"
+    },
+    {
+      "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
+      "url": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
+      "source": "securityweek",
+      "published": "2026-12-24T12:25:47.000Z",
+      "topic": "Vulnerability"
+    },
+    {
+      "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+      "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+      "source": "securityweek",
+      "published": "2026-12-24T12:19:04.000Z",
+      "topic": "Breach"
+    },
     {
       "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
       "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
@@ -17,6 +59,13 @@
       "topic": "Vulnerability"
     },
     {
+      "title": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington",
+      "url": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits",
+      "source": "therecord",
+      "published": "2026-12-24T09:30:00.000Z",
+      "topic": "News"
+    },
+    {
       "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
       "url": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
       "source": "securityweek",
@@ -29,13 +78,6 @@
       "source": "securityweek",
       "published": "2026-12-24T06:29:15.000Z",
       "topic": "Vulnerability"
-    },
-    {
-      "title": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington",
-      "url": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits",
-      "source": "therecord",
-      "published": "2026-12-24T00:00:00.000Z",
-      "topic": "News"
     },
     {
       "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
@@ -185,20 +227,6 @@
       "topic": "Breach"
     },
     {
-      "title": "Financial services giant Voya discloses data breach affecting advisors",
-      "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
-      "source": "bleepingcomputer",
-      "published": "2026-12-23T10:40:05.000Z",
-      "topic": "Breach"
-    },
-    {
-      "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
-      "source": "bleepingcomputer",
-      "published": "2026-12-23T09:34:17.000Z",
-      "topic": "Vulnerability"
-    },
-    {
       "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
       "url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
       "source": "securityweek",
@@ -262,13 +290,6 @@
       "topic": "Vulnerability"
     },
     {
-      "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
-      "url": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
-      "source": "securityweek",
-      "published": "2026-12-22T16:33:51.000Z",
-      "topic": "News"
-    },
-    {
       "title": "Samba security advisory (AV26-1295)",
       "url": "https://cyber.gc.ca/en/alerts-advisories/samba-security-advisory-av26-1295",
       "source": "cccs",
@@ -283,24 +304,10 @@
       "topic": "AI"
     },
     {
-      "title": "Game Over: Continue?",
-      "url": "https://www.securityweek.com/game-over-continue/",
-      "source": "securityweek",
-      "published": "2026-12-22T14:30:00.000Z",
-      "topic": "News"
-    },
-    {
       "title": "Trellix security advisory (AV26-1293)",
       "url": "https://cyber.gc.ca/en/alerts-advisories/trellix-security-advisory-av26-1293",
       "source": "cccs",
       "published": "2026-12-22T14:16:57.000Z",
-      "topic": "Vulnerability"
-    },
-    {
-      "title": "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
-      "url": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/",
-      "source": "securityweek",
-      "published": "2026-12-22T13:47:29.000Z",
       "topic": "Vulnerability"
     },
     {
