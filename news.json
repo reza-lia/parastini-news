@@ -1,7 +1,14 @@
 {
   "version": 1,
-  "updated": "2026-12-25T12:10:03.307Z",
+  "updated": "2026-12-25T15:10:03.018Z",
   "items": [
+    {
+      "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+      "url": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
+      "source": "securityweek",
+      "published": "2026-12-25T12:33:46.000Z",
+      "topic": "Vulnerability"
+    },
     {
       "title": "Singapore healthcare data breach impacts 1.1 million people",
       "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
@@ -262,13 +269,6 @@
       "topic": "Breach"
     },
     {
-      "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
-      "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
-      "source": "securityweek",
-      "published": "2026-12-23T06:47:22.000Z",
-      "topic": "Vulnerability"
-    },
-    {
       "title": "Webmin security advisory (AV26-1296)",
       "url": "https://cyber.gc.ca/en/alerts-advisories/webmin-security-advisory-av26-1296",
       "source": "cccs",
@@ -393,13 +393,6 @@
       "source": "krebs",
       "published": "2026-12-16T03:00:29.000Z",
       "topic": "AI"
-    },
-    {
-      "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
-      "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
-      "source": "krebs",
-      "published": "2026-12-11T13:07:34.000Z",
-      "topic": "News"
     }
   ]
 }
