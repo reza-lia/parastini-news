@@ -1,7 +1,14 @@
 {
   "version": 1,
-  "updated": "2026-12-26T12:10:03.247Z",
+  "updated": "2026-12-26T15:10:02.955Z",
   "items": [
+    {
+      "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+      "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+      "source": "bleepingcomputer",
+      "published": "2026-12-26T14:31:40.000Z",
+      "topic": "News"
+    },
     {
       "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
       "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
@@ -168,13 +175,6 @@
       "url": "https://cyberscoop.com/house-leaders-press-financial-industry-on-quantum-era-encryption/",
       "source": "cyberscoop",
       "published": "2026-12-23T18:15:10.000Z",
-      "topic": "News"
-    },
-    {
-      "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
-      "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
-      "source": "bleepingcomputer",
-      "published": "2026-12-23T17:40:49.000Z",
       "topic": "News"
     },
     {
