@@ -1,7 +1,21 @@
 {
   "version": 1,
-  "updated": "2026-12-26T15:10:02.955Z",
+  "updated": "2026-12-26T18:10:03.182Z",
   "items": [
+    {
+      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+      "source": "bleepingcomputer",
+      "published": "2026-12-26T16:49:38.000Z",
+      "topic": "AI"
+    },
+    {
+      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+      "source": "bleepingcomputer",
+      "published": "2026-12-26T15:32:34.000Z",
+      "topic": "Vulnerability"
+    },
     {
       "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
       "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
@@ -143,13 +157,6 @@
       "topic": "Breach"
     },
     {
-      "title": "Australian agencies pause online services over holidays to thwart hackers",
-      "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
-      "source": "bleepingcomputer",
-      "published": "2026-12-23T20:19:22.000Z",
-      "topic": "News"
-    },
-    {
       "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
       "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
       "source": "therecord",
@@ -162,13 +169,6 @@
       "source": "cccs",
       "published": "2026-12-23T19:33:12.000Z",
       "topic": "Vulnerability"
-    },
-    {
-      "title": "W3C resets all account passwords after hackers breach its systems",
-      "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
-      "source": "bleepingcomputer",
-      "published": "2026-12-23T18:33:14.000Z",
-      "topic": "Breach"
     },
     {
       "title": "House leaders press financial industry on quantum-era encryption",
