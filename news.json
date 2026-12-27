@@ -1,7 +1,21 @@
 {
   "version": 1,
-  "updated": "2026-12-27T15:10:02.930Z",
+  "updated": "2026-12-27T18:10:03.358Z",
   "items": [
+    {
+      "title": "Vodafone data breach exposes banking details of some UK customers",
+      "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+      "source": "bleepingcomputer",
+      "published": "2026-12-27T16:40:59.000Z",
+      "topic": "Breach"
+    },
+    {
+      "title": "Rogers warns of data breach impacting internet and TV customers",
+      "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+      "source": "bleepingcomputer",
+      "published": "2026-12-27T15:37:46.000Z",
+      "topic": "Breach"
+    },
     {
       "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
       "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
@@ -115,13 +129,6 @@
       "topic": "Vulnerability"
     },
     {
-      "title": "MongoDB warns of critical flaw enabling admin password resets",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
-      "source": "bleepingcomputer",
-      "published": "2026-12-24T09:49:51.000Z",
-      "topic": "Vulnerability"
-    },
-    {
       "title": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington",
       "url": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits",
       "source": "therecord",
@@ -148,13 +155,6 @@
       "source": "therecord",
       "published": "2026-12-23T21:25:00.000Z",
       "topic": "News"
-    },
-    {
-      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
-      "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
-      "source": "bleepingcomputer",
-      "published": "2026-12-23T20:56:29.000Z",
-      "topic": "Breach"
     },
     {
       "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
