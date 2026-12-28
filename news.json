@@ -1,7 +1,42 @@
 {
   "version": 1,
-  "updated": "2026-12-28T15:10:03.110Z",
+  "updated": "2026-12-28T18:10:03.232Z",
   "items": [
+    {
+      "title": "Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees",
+      "url": "https://therecord.media/cyberattack-targets-hamburg-hacker-conference",
+      "source": "therecord",
+      "published": "2026-12-28T17:15:00.000Z",
+      "topic": "News"
+    },
+    {
+      "title": "Google is putting crypto-cracking guardrails on Gemini",
+      "url": "https://cyberscoop.com/google-gemini-carbon-neon-cryptography-guardrails-pqc/",
+      "source": "cyberscoop",
+      "published": "2026-12-28T16:59:13.000Z",
+      "topic": "News"
+    },
+    {
+      "title": "Coinbase confirms security incident after $84 million stolen on Christmas Day",
+      "url": "https://therecord.media/coinbase-crypto-theft-cyberattack",
+      "source": "therecord",
+      "published": "2026-12-28T16:45:00.000Z",
+      "topic": "News"
+    },
+    {
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "source": "bleepingcomputer",
+      "published": "2026-12-28T15:45:22.000Z",
+      "topic": "Breach"
+    },
+    {
+      "title": "Anthropic removes Claude app system scanner after privacy backlash",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+      "source": "bleepingcomputer",
+      "published": "2026-12-28T15:23:54.000Z",
+      "topic": "Policy and law"
+    },
     {
       "title": "French law firm whose clients include Telegram’s Durov confirms cyberattack",
       "url": "https://therecord.media/france-cyberattack-ransomware-anubis",
@@ -24,7 +59,7 @@
       "topic": "News"
     },
     {
-      "title": "Christmas cyberattack on Krakow disrupts parking payments, municipal services",
+      "title": "Cyberattack on Krakow disrupts parking payments, municipal services",
       "url": "https://therecord.media/krakow-poland-cyberattack-outages",
       "source": "therecord",
       "published": "2026-12-28T13:00:00.000Z",
@@ -115,25 +150,11 @@
       "topic": "News"
     },
     {
-      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
-      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
-      "source": "bleepingcomputer",
-      "published": "2026-12-25T15:21:32.000Z",
-      "topic": "News"
-    },
-    {
       "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
       "url": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
       "source": "securityweek",
       "published": "2026-12-25T12:33:46.000Z",
       "topic": "Vulnerability"
-    },
-    {
-      "title": "Singapore healthcare data breach impacts 1.1 million people",
-      "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
-      "source": "bleepingcomputer",
-      "published": "2026-12-24T20:35:45.000Z",
-      "topic": "Breach"
     },
     {
       "title": "Exposed servers reveal how AI agents are going after the US government",
@@ -262,13 +283,6 @@
       "topic": "Phishing and fraud"
     },
     {
-      "title": "Hackers test bank accounts after cyberattack on French accounting software firm",
-      "url": "https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm",
-      "source": "therecord",
-      "published": "2026-12-23T14:33:00.000Z",
-      "topic": "News"
-    },
-    {
       "title": "TeamViewer security advisory (AV26-1297)",
       "url": "https://cyber.gc.ca/en/alerts-advisories/teamviewer-security-advisory-av26-1297",
       "source": "cccs",
@@ -295,13 +309,6 @@
       "source": "cccs",
       "published": "2026-12-22T19:30:48.000Z",
       "topic": "Vulnerability"
-    },
-    {
-      "title": "Guitar Center says 4.3 million had payment card info stolen during Black Friday breach",
-      "url": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach",
-      "source": "therecord",
-      "published": "2026-12-22T18:51:00.000Z",
-      "topic": "Breach"
     },
     {
       "title": "Apple security advisory (AV26-1294) - Update 1",
@@ -365,13 +372,6 @@
       "source": "cyberscoop",
       "published": "2026-12-21T20:35:50.000Z",
       "topic": "News"
-    },
-    {
-      "title": "The AI-powered attack wave is real, but it’s built on old mistakes",
-      "url": "https://cyberscoop.com/ai-powered-cyberattacks-artex-cyberstrike-ai-xalgorix-security-hygiene/",
-      "source": "cyberscoop",
-      "published": "2026-12-21T19:59:49.000Z",
-      "topic": "AI"
     },
     {
       "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
