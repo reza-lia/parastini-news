@@ -1,7 +1,49 @@
 {
   "version": 1,
-  "updated": "2026-12-28T12:10:02.996Z",
+  "updated": "2026-12-28T15:10:03.110Z",
   "items": [
+    {
+      "title": "French law firm whose clients include Telegram’s Durov confirms cyberattack",
+      "url": "https://therecord.media/france-cyberattack-ransomware-anubis",
+      "source": "therecord",
+      "published": "2026-12-28T14:45:00.000Z",
+      "topic": "Policy and law"
+    },
+    {
+      "title": "Microsoft to disable Exchange Online basic auth by default in January",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+      "source": "bleepingcomputer",
+      "published": "2026-12-28T14:39:18.000Z",
+      "topic": "News"
+    },
+    {
+      "title": "Microsoft Teams now lets admins block custom file extensions",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+      "source": "bleepingcomputer",
+      "published": "2026-12-28T13:28:56.000Z",
+      "topic": "News"
+    },
+    {
+      "title": "Christmas cyberattack on Krakow disrupts parking payments, municipal services",
+      "url": "https://therecord.media/krakow-poland-cyberattack-outages",
+      "source": "therecord",
+      "published": "2026-12-28T13:00:00.000Z",
+      "topic": "News"
+    },
+    {
+      "title": "Academic publishing giant Springer Nature hit by cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+      "source": "bleepingcomputer",
+      "published": "2026-12-28T12:23:41.000Z",
+      "topic": "News"
+    },
+    {
+      "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
+      "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
+      "source": "securityweek",
+      "published": "2026-12-28T12:15:22.000Z",
+      "topic": "Breach"
+    },
     {
       "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
       "url": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
@@ -122,20 +164,6 @@
       "topic": "News"
     },
     {
-      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
-      "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
-      "source": "bleepingcomputer",
-      "published": "2026-12-24T14:00:43.000Z",
-      "topic": "Breach"
-    },
-    {
-      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
-      "source": "bleepingcomputer",
-      "published": "2026-12-24T13:02:50.000Z",
-      "topic": "Vulnerability"
-    },
-    {
       "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
       "url": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
       "source": "securityweek",
@@ -157,24 +185,10 @@
       "topic": "Breach"
     },
     {
-      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
-      "source": "bleepingcomputer",
-      "published": "2026-12-24T10:50:25.000Z",
-      "topic": "Vulnerability"
-    },
-    {
       "title": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington",
       "url": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits",
       "source": "therecord",
       "published": "2026-12-24T09:30:00.000Z",
-      "topic": "News"
-    },
-    {
-      "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
-      "url": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
-      "source": "securityweek",
-      "published": "2026-12-24T08:59:53.000Z",
       "topic": "News"
     },
     {
