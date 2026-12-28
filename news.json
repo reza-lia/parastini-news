@@ -1,7 +1,28 @@
 {
   "version": 1,
-  "updated": "2026-12-28T18:10:03.232Z",
+  "updated": "2026-12-28T21:10:03.255Z",
   "items": [
+    {
+      "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+      "source": "bleepingcomputer",
+      "published": "2026-12-28T19:59:35.000Z",
+      "topic": "Vulnerability"
+    },
+    {
+      "title": "University of Arizona delays classes after cyberattack",
+      "url": "https://therecord.media/arizona-cyberattack-university-ai",
+      "source": "therecord",
+      "published": "2026-12-28T19:15:00.000Z",
+      "topic": "News"
+    },
+    {
+      "title": "Cyberattack disrupts access to hundreds of scientific journals",
+      "url": "https://therecord.media/cyberattack-disrupts-access-to-science-journals",
+      "source": "therecord",
+      "published": "2026-12-28T18:59:00.000Z",
+      "topic": "News"
+    },
     {
       "title": "Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees",
       "url": "https://therecord.media/cyberattack-targets-hamburg-hacker-conference",
@@ -80,6 +101,13 @@
       "topic": "Breach"
     },
     {
+      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+      "source": "cisa",
+      "published": "2026-12-28T12:00:00.000Z",
+      "topic": "Vulnerability"
+    },
+    {
       "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
       "url": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
       "source": "securityweek",
@@ -141,13 +169,6 @@
       "source": "bleepingcomputer",
       "published": "2026-12-26T15:32:34.000Z",
       "topic": "Vulnerability"
-    },
-    {
-      "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
-      "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
-      "source": "bleepingcomputer",
-      "published": "2026-12-26T14:31:40.000Z",
-      "topic": "News"
     },
     {
       "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
@@ -248,13 +269,6 @@
       "topic": "AI"
     },
     {
-      "title": "Fidelity becomes latest UK investment platform to report data breach",
-      "url": "https://therecord.media/fidelity-uk-investment-platform-data-breach",
-      "source": "therecord",
-      "published": "2026-12-23T16:30:00.000Z",
-      "topic": "Breach"
-    },
-    {
       "title": "Adobe security advisory (AV26-1300)",
       "url": "https://cyber.gc.ca/en/alerts-advisories/adobe-security-advisory-av26-1300",
       "source": "cccs",
@@ -274,13 +288,6 @@
       "source": "cccs",
       "published": "2026-12-23T15:30:27.000Z",
       "topic": "Vulnerability"
-    },
-    {
-      "title": "Suspected scam compound boss extradited to US from Japan",
-      "url": "https://therecord.media/alleged-scam-compound-boss-su-yuanmiao-extradited-to-us",
-      "source": "therecord",
-      "published": "2026-12-23T15:20:00.000Z",
-      "topic": "Phishing and fraud"
     },
     {
       "title": "TeamViewer security advisory (AV26-1297)",
@@ -378,13 +385,6 @@
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
       "source": "cisa",
       "published": "2026-12-18T12:00:00.000Z",
-      "topic": "Vulnerability"
-    },
-    {
-      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-      "source": "cisa",
-      "published": "2026-12-17T12:00:00.000Z",
       "topic": "Vulnerability"
     },
     {
