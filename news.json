@@ -1,7 +1,21 @@
 {
   "version": 1,
-  "updated": "2026-12-28T06:10:03.046Z",
+  "updated": "2026-12-28T09:10:03.074Z",
   "items": [
+    {
+      "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
+      "url": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
+      "source": "securityweek",
+      "published": "2026-12-28T07:50:08.000Z",
+      "topic": "Policy and law"
+    },
+    {
+      "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+      "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
+      "source": "securityweek",
+      "published": "2026-12-28T07:27:09.000Z",
+      "topic": "Vulnerability"
+    },
     {
       "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
       "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
@@ -252,20 +266,6 @@
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
       "source": "cisa",
       "published": "2026-12-23T12:00:00.000Z",
-      "topic": "Vulnerability"
-    },
-    {
-      "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
-      "url": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
-      "source": "securityweek",
-      "published": "2026-12-23T11:49:58.000Z",
-      "topic": "Breach"
-    },
-    {
-      "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
-      "url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
-      "source": "securityweek",
-      "published": "2026-12-23T09:22:29.000Z",
       "topic": "Vulnerability"
     },
     {
