@@ -1,7 +1,28 @@
 {
   "version": 1,
-  "updated": "2026-12-29T06:10:03.003Z",
+  "updated": "2026-12-29T09:10:03.031Z",
   "items": [
+    {
+      "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+      "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+      "source": "securityweek",
+      "published": "2026-12-29T08:42:00.000Z",
+      "topic": "Vulnerability"
+    },
+    {
+      "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
+      "url": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
+      "source": "securityweek",
+      "published": "2026-12-29T08:22:46.000Z",
+      "topic": "News"
+    },
+    {
+      "title": "Citrix discloses breach, urges customers to rotate credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+      "source": "bleepingcomputer",
+      "published": "2026-12-29T08:14:58.000Z",
+      "topic": "Breach"
+    },
     {
       "title": "Japan suspends some online services after My Number Portal breach",
       "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
@@ -164,13 +185,6 @@
       "topic": "Breach"
     },
     {
-      "title": "Rogers warns of data breach impacting internet and TV customers",
-      "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
-      "source": "bleepingcomputer",
-      "published": "2026-12-27T15:37:46.000Z",
-      "topic": "Breach"
-    },
-    {
       "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
       "url": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
       "source": "securityweek",
@@ -211,20 +225,6 @@
       "source": "securityweek",
       "published": "2026-12-24T12:34:14.000Z",
       "topic": "Vulnerability"
-    },
-    {
-      "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
-      "url": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
-      "source": "securityweek",
-      "published": "2026-12-24T12:25:47.000Z",
-      "topic": "Vulnerability"
-    },
-    {
-      "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
-      "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
-      "source": "securityweek",
-      "published": "2026-12-24T12:19:04.000Z",
-      "topic": "Breach"
     },
     {
       "title": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington",
