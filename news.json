@@ -1,7 +1,42 @@
 {
   "version": 1,
-  "updated": "2026-12-29T09:10:03.031Z",
+  "updated": "2026-12-29T12:10:02.943Z",
   "items": [
+    {
+      "title": "In 2027, the hardest part of remediation will be the fix itself",
+      "url": "https://cyberscoop.com/2027-software-vulnerability-remediation-ai-supply-chain-sonatype-op-ed/",
+      "source": "cyberscoop",
+      "published": "2026-12-29T11:00:00.000Z",
+      "topic": "News"
+    },
+    {
+      "title": "Microsoft Defender fails to block malicious sites on iPhones",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
+      "source": "bleepingcomputer",
+      "published": "2026-12-29T10:56:50.000Z",
+      "topic": "News"
+    },
+    {
+      "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
+      "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
+      "source": "securityweek",
+      "published": "2026-12-29T10:50:00.000Z",
+      "topic": "Vulnerability"
+    },
+    {
+      "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+      "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
+      "source": "securityweek",
+      "published": "2026-12-29T10:25:43.000Z",
+      "topic": "Vulnerability"
+    },
+    {
+      "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+      "source": "bleepingcomputer",
+      "published": "2026-12-29T09:16:32.000Z",
+      "topic": "Vulnerability"
+    },
     {
       "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
       "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
@@ -122,13 +157,6 @@
       "topic": "News"
     },
     {
-      "title": "Academic publishing giant Springer Nature hit by cyberattack",
-      "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
-      "source": "bleepingcomputer",
-      "published": "2026-12-28T12:23:41.000Z",
-      "topic": "News"
-    },
-    {
       "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
       "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
       "source": "securityweek",
@@ -178,20 +206,6 @@
       "topic": "Breach"
     },
     {
-      "title": "Vodafone data breach exposes banking details of some UK customers",
-      "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
-      "source": "bleepingcomputer",
-      "published": "2026-12-27T16:40:59.000Z",
-      "topic": "Breach"
-    },
-    {
-      "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
-      "url": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
-      "source": "securityweek",
-      "published": "2026-12-25T12:33:46.000Z",
-      "topic": "Vulnerability"
-    },
-    {
       "title": "Exposed servers reveal how AI agents are going after the US government",
       "url": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/",
       "source": "cyberscoop",
@@ -218,13 +232,6 @@
       "source": "therecord",
       "published": "2026-12-24T15:00:00.000Z",
       "topic": "News"
-    },
-    {
-      "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
-      "url": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
-      "source": "securityweek",
-      "published": "2026-12-24T12:34:14.000Z",
-      "topic": "Vulnerability"
     },
     {
       "title": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington",
@@ -371,13 +378,6 @@
       "url": "https://cyberscoop.com/unsealed-indictment-shinyhunters-breachforums-french-men-charged/",
       "source": "cyberscoop",
       "published": "2026-12-21T22:03:55.000Z",
-      "topic": "News"
-    },
-    {
-      "title": "Section 702 spying powers re-upped temporarily, with some changes and an uncertain future",
-      "url": "https://cyberscoop.com/fisa-section-702-temporary-six-month-reauthorization-june-2027/",
-      "source": "cyberscoop",
-      "published": "2026-12-21T20:35:50.000Z",
       "topic": "News"
     },
     {
