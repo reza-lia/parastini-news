@@ -1,7 +1,70 @@
 {
   "version": 1,
-  "updated": "2026-12-29T12:10:02.943Z",
+  "updated": "2026-12-29T15:10:03.068Z",
   "items": [
+    {
+      "title": "SonicWall security advisory (AV26-1289) – Update 1",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/sonicwall-security-advisory-av26-1289",
+      "source": "cccs",
+      "published": "2026-12-29T15:05:46.000Z",
+      "topic": "Vulnerability"
+    },
+    {
+      "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+      "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+      "source": "bleepingcomputer",
+      "published": "2026-12-29T15:00:16.000Z",
+      "topic": "Breach"
+    },
+    {
+      "title": "Hidden Claude Code data collector used on less than 10% of users",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+      "source": "bleepingcomputer",
+      "published": "2026-12-29T14:43:10.000Z",
+      "topic": "News"
+    },
+    {
+      "title": "Citrix says breach exposed customers’ device management credentials",
+      "url": "https://therecord.media/citrix-cyberattack-breach-cloud",
+      "source": "therecord",
+      "published": "2026-12-29T13:30:00.000Z",
+      "topic": "Breach"
+    },
+    {
+      "title": "Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach",
+      "url": "https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach",
+      "source": "therecord",
+      "published": "2026-12-29T13:27:00.000Z",
+      "topic": "Breach"
+    },
+    {
+      "title": "CISO Conversations: James Blake, CISO of CISOs",
+      "url": "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/",
+      "source": "securityweek",
+      "published": "2026-12-29T13:02:30.000Z",
+      "topic": "News"
+    },
+    {
+      "title": "Red Hat Investigating Ansible Galaxy Hack",
+      "url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
+      "source": "securityweek",
+      "published": "2026-12-29T13:00:19.000Z",
+      "topic": "News"
+    },
+    {
+      "title": "Russia arrests cybersecurity executive suspected of spying for Ukraine",
+      "url": "https://therecord.media/russia-ukraine-cyber-arrest-fsb",
+      "source": "therecord",
+      "published": "2026-12-29T13:00:00.000Z",
+      "topic": "Policy and law"
+    },
+    {
+      "title": "Red Hat takes Ansible Galaxy offline following security breach",
+      "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+      "source": "bleepingcomputer",
+      "published": "2026-12-29T12:28:42.000Z",
+      "topic": "Breach"
+    },
     {
       "title": "In 2027, the hardest part of remediation will be the fix itself",
       "url": "https://cyberscoop.com/2027-software-vulnerability-remediation-ai-supply-chain-sonatype-op-ed/",
@@ -122,32 +185,11 @@
       "topic": "Breach"
     },
     {
-      "title": "Anthropic removes Claude app system scanner after privacy backlash",
-      "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
-      "source": "bleepingcomputer",
-      "published": "2026-12-28T15:23:54.000Z",
-      "topic": "Policy and law"
-    },
-    {
       "title": "French law firm whose clients include Telegram’s Durov confirms cyberattack",
       "url": "https://therecord.media/france-cyberattack-ransomware-anubis",
       "source": "therecord",
       "published": "2026-12-28T14:45:00.000Z",
       "topic": "Policy and law"
-    },
-    {
-      "title": "Microsoft to disable Exchange Online basic auth by default in January",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
-      "source": "bleepingcomputer",
-      "published": "2026-12-28T14:39:18.000Z",
-      "topic": "News"
-    },
-    {
-      "title": "Microsoft Teams now lets admins block custom file extensions",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
-      "source": "bleepingcomputer",
-      "published": "2026-12-28T13:28:56.000Z",
-      "topic": "News"
     },
     {
       "title": "Cyberattack on Krakow disrupts parking payments, municipal services",
@@ -192,20 +234,6 @@
       "topic": "Policy and law"
     },
     {
-      "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
-      "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
-      "source": "securityweek",
-      "published": "2026-12-28T07:27:09.000Z",
-      "topic": "Vulnerability"
-    },
-    {
-      "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
-      "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
-      "source": "securityweek",
-      "published": "2026-12-28T05:41:08.000Z",
-      "topic": "Breach"
-    },
-    {
       "title": "Exposed servers reveal how AI agents are going after the US government",
       "url": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/",
       "source": "cyberscoop",
@@ -232,27 +260,6 @@
       "source": "therecord",
       "published": "2026-12-24T15:00:00.000Z",
       "topic": "News"
-    },
-    {
-      "title": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington",
-      "url": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits",
-      "source": "therecord",
-      "published": "2026-12-24T09:30:00.000Z",
-      "topic": "News"
-    },
-    {
-      "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
-      "url": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
-      "source": "therecord",
-      "published": "2026-12-23T21:25:00.000Z",
-      "topic": "News"
-    },
-    {
-      "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
-      "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
-      "source": "therecord",
-      "published": "2026-12-23T20:00:00.000Z",
-      "topic": "Ransomware"
     },
     {
       "title": "MongoDB security advisory (AV26-1301)",
@@ -322,13 +329,6 @@
       "url": "https://cyber.gc.ca/en/alerts-advisories/servicenow-security-advisory-av26-1285",
       "source": "cccs",
       "published": "2026-12-22T19:30:48.000Z",
-      "topic": "Vulnerability"
-    },
-    {
-      "title": "Apple security advisory (AV26-1294) - Update 1",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/apple-security-advisory-av26-1294",
-      "source": "cccs",
-      "published": "2026-12-22T18:40:46.000Z",
       "topic": "Vulnerability"
     },
     {
