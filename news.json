@@ -1,7 +1,21 @@
 {
   "version": 1,
-  "updated": "2026-12-29T21:10:03.115Z",
+  "updated": "2026-12-30T00:10:03.006Z",
   "items": [
+    {
+      "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "source": "krebs",
+      "published": "2026-12-29T23:17:21.000Z",
+      "topic": "News"
+    },
+    {
+      "title": "Wyoming latest state to declare state of emergency after series of cyber intrusions",
+      "url": "https://therecord.media/wyoming-state-government-cyberattacks",
+      "source": "therecord",
+      "published": "2026-12-29T21:19:00.000Z",
+      "topic": "News"
+    },
     {
       "title": "PaperCut patches seven flaws exploited in zero-day attacks",
       "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
@@ -259,13 +273,6 @@
       "url": "https://cyberscoop.com/google-gemini-carbon-neon-cryptography-guardrails-pqc/",
       "source": "cyberscoop",
       "published": "2026-12-28T16:59:13.000Z",
-      "topic": "News"
-    },
-    {
-      "title": "Coinbase confirms security incident after $84 million stolen on Christmas Day",
-      "url": "https://therecord.media/coinbase-crypto-theft-cyberattack",
-      "source": "therecord",
-      "published": "2026-12-28T16:45:00.000Z",
       "topic": "News"
     },
     {
