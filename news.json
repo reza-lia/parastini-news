@@ -1,7 +1,56 @@
 {
   "version": 1,
-  "updated": "2026-12-30T15:10:03.316Z",
+  "updated": "2026-12-30T18:10:02.963Z",
   "items": [
+    {
+      "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+      "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
+      "source": "securityweek",
+      "published": "2026-12-30T17:34:33.000Z",
+      "topic": "Vulnerability"
+    },
+    {
+      "title": "VMware security advisory (AV26-1279) – Update 1",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/vmware-security-advisory-av26-1279",
+      "source": "cccs",
+      "published": "2026-12-30T16:57:36.000Z",
+      "topic": "Vulnerability"
+    },
+    {
+      "title": "Trellix security advisory (AV26-1293) - Update 1",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/trellix-security-advisory-av26-1293",
+      "source": "cccs",
+      "published": "2026-12-30T16:53:42.000Z",
+      "topic": "Vulnerability"
+    },
+    {
+      "title": "PaperCut security advisory (AV26-1305) - Update 1",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/papercut-security-advisory-av26-1305",
+      "source": "cccs",
+      "published": "2026-12-30T16:49:41.000Z",
+      "topic": "Vulnerability"
+    },
+    {
+      "title": "Princess Cruises phishing emails use real customer booking data",
+      "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+      "source": "bleepingcomputer",
+      "published": "2026-12-30T16:31:42.000Z",
+      "topic": "Phishing and fraud"
+    },
+    {
+      "title": "Ubiquiti security advisory (AV26-1309)",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/ubiquiti-security-advisory-av26-1309",
+      "source": "cccs",
+      "published": "2026-12-30T15:57:08.000Z",
+      "topic": "Vulnerability"
+    },
+    {
+      "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+      "source": "bleepingcomputer",
+      "published": "2026-12-30T15:26:18.000Z",
+      "topic": "News"
+    },
     {
       "title": "Apache Software Foundation discloses breach, resets credentials",
       "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
@@ -178,13 +227,6 @@
       "topic": "Vulnerability"
     },
     {
-      "title": "PaperCut security advisory (AV26-1305)",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/papercut-security-advisory-av26-1305",
-      "source": "cccs",
-      "published": "2026-12-29T16:07:05.000Z",
-      "topic": "Vulnerability"
-    },
-    {
       "title": "IBM security advisory (AV26-1304)",
       "url": "https://cyber.gc.ca/en/alerts-advisories/ibm-security-advisory-av26-1304",
       "source": "cccs",
@@ -211,20 +253,6 @@
       "source": "cccs",
       "published": "2026-12-29T15:05:46.000Z",
       "topic": "Vulnerability"
-    },
-    {
-      "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
-      "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
-      "source": "bleepingcomputer",
-      "published": "2026-12-29T15:00:16.000Z",
-      "topic": "Breach"
-    },
-    {
-      "title": "Hidden Claude Code data collector used on less than 10% of users",
-      "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
-      "source": "bleepingcomputer",
-      "published": "2026-12-29T14:43:10.000Z",
-      "topic": "News"
     },
     {
       "title": "Citrix says breach exposed customers’ device management credentials",
@@ -290,13 +318,6 @@
       "topic": "Vulnerability"
     },
     {
-      "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
-      "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
-      "source": "securityweek",
-      "published": "2026-12-29T08:42:00.000Z",
-      "topic": "Vulnerability"
-    },
-    {
       "title": "University of Arizona delays classes after cyberattack",
       "url": "https://therecord.media/arizona-cyberattack-university-ai",
       "source": "therecord",
@@ -332,20 +353,6 @@
       "topic": "Vulnerability"
     },
     {
-      "title": "Tanium security advisory (AV26-1302)",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/tanium-security-advisory-av26-1302",
-      "source": "cccs",
-      "published": "2026-12-24T15:29:26.000Z",
-      "topic": "Vulnerability"
-    },
-    {
-      "title": "MongoDB security advisory (AV26-1301)",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/mongodb-security-advisory-av26-1301",
-      "source": "cccs",
-      "published": "2026-12-23T19:33:12.000Z",
-      "topic": "Vulnerability"
-    },
-    {
       "title": "House leaders press financial industry on quantum-era encryption",
       "url": "https://cyberscoop.com/house-leaders-press-financial-industry-on-quantum-era-encryption/",
       "source": "cyberscoop",
@@ -358,13 +365,6 @@
       "source": "cyberscoop",
       "published": "2026-12-23T16:55:31.000Z",
       "topic": "AI"
-    },
-    {
-      "title": "Adobe security advisory (AV26-1300)",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/adobe-security-advisory-av26-1300",
-      "source": "cccs",
-      "published": "2026-12-23T15:53:14.000Z",
-      "topic": "Vulnerability"
     },
     {
       "title": "USPS confirms cyberattack after extortion group claims theft of customer, employee data",
