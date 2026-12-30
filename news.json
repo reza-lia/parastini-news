@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-30T00:10:03.006Z",
+  "updated": "2026-12-30T03:10:03.772Z",
   "items": [
     {
       "title": "Happy 17th Birthday to KrebsOnSecurity.com",
@@ -407,13 +407,6 @@
       "source": "ncsc",
       "published": "2026-12-16T12:00:00.000Z",
       "topic": "Alert"
-    },
-    {
-      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
-      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "source": "krebs",
-      "published": "2026-12-16T03:00:29.000Z",
-      "topic": "AI"
     }
   ]
 }
