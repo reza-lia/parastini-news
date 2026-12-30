@@ -1,7 +1,21 @@
 {
   "version": 1,
-  "updated": "2026-12-30T09:10:03.263Z",
+  "updated": "2026-12-30T12:10:03.229Z",
   "items": [
+    {
+      "title": "How AI can help federal cyber defenders outpace adversaries",
+      "url": "https://cyberscoop.com/ai-federal-cyber-defenders-outpace-adversaries-crogl-op-ed/",
+      "source": "cyberscoop",
+      "published": "2026-12-30T11:00:00.000Z",
+      "topic": "AI"
+    },
+    {
+      "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+      "source": "bleepingcomputer",
+      "published": "2026-12-30T09:16:32.000Z",
+      "topic": "News"
+    },
     {
       "title": "Oscar Health Data Breaches Impact 8.1 Million People",
       "url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
@@ -262,13 +276,6 @@
       "topic": "Vulnerability"
     },
     {
-      "title": "Citrix discloses breach, urges customers to rotate credentials",
-      "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
-      "source": "bleepingcomputer",
-      "published": "2026-12-29T08:14:58.000Z",
-      "topic": "Breach"
-    },
-    {
       "title": "University of Arizona delays classes after cyberattack",
       "url": "https://therecord.media/arizona-cyberattack-university-ai",
       "source": "therecord",
@@ -367,13 +374,6 @@
       "topic": "Ransomware"
     },
     {
-      "title": "Apple patches iPhone flaws, including one suspected in targeted attacks",
-      "url": "https://cyberscoop.com/apple-patches-ios-27-3-1-zero-day-cve-2026-145459-mobilebackup/",
-      "source": "cyberscoop",
-      "published": "2026-12-22T17:06:17.000Z",
-      "topic": "Vulnerability"
-    },
-    {
       "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
       "source": "cisa",
@@ -393,20 +393,6 @@
       "source": "cisa",
       "published": "2026-12-18T12:00:00.000Z",
       "topic": "Vulnerability"
-    },
-    {
-      "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
-      "source": "cisa",
-      "published": "2026-12-16T12:00:00.000Z",
-      "topic": "Vulnerability"
-    },
-    {
-      "title": "Supporting the UK through the migration to post-quantum cryptography",
-      "url": "https://www.ncsc.gov.uk/blogs/supporting-the-uk-through-the-migration-to-post-quantum-cryptography",
-      "source": "ncsc",
-      "published": "2026-12-16T12:00:00.000Z",
-      "topic": "Alert"
     }
   ]
 }
