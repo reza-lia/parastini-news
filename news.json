@@ -1,7 +1,42 @@
 {
   "version": 1,
-  "updated": "2026-12-30T06:10:03.155Z",
+  "updated": "2026-12-30T09:10:03.263Z",
   "items": [
+    {
+      "title": "Oscar Health Data Breaches Impact 8.1 Million People",
+      "url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
+      "source": "securityweek",
+      "published": "2026-12-30T09:06:43.000Z",
+      "topic": "Breach"
+    },
+    {
+      "title": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
+      "url": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/",
+      "source": "securityweek",
+      "published": "2026-12-30T09:03:21.000Z",
+      "topic": "News"
+    },
+    {
+      "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+      "url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+      "source": "securityweek",
+      "published": "2026-12-30T08:22:42.000Z",
+      "topic": "Vulnerability"
+    },
+    {
+      "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+      "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+      "source": "bleepingcomputer",
+      "published": "2026-12-30T08:14:11.000Z",
+      "topic": "Vulnerability"
+    },
+    {
+      "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
+      "url": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
+      "source": "securityweek",
+      "published": "2026-12-30T07:23:20.000Z",
+      "topic": "Breach"
+    },
     {
       "title": "Happy 17th Birthday to KrebsOnSecurity.com",
       "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
@@ -227,24 +262,10 @@
       "topic": "Vulnerability"
     },
     {
-      "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
-      "url": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
-      "source": "securityweek",
-      "published": "2026-12-29T08:22:46.000Z",
-      "topic": "News"
-    },
-    {
       "title": "Citrix discloses breach, urges customers to rotate credentials",
       "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
       "source": "bleepingcomputer",
       "published": "2026-12-29T08:14:58.000Z",
-      "topic": "Breach"
-    },
-    {
-      "title": "Japan suspends some online services after My Number Portal breach",
-      "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
-      "source": "bleepingcomputer",
-      "published": "2026-12-28T22:51:08.000Z",
       "topic": "Breach"
     },
     {
@@ -276,32 +297,11 @@
       "topic": "News"
     },
     {
-      "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
-      "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
-      "source": "securityweek",
-      "published": "2026-12-28T12:15:22.000Z",
-      "topic": "Breach"
-    },
-    {
       "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
       "source": "cisa",
       "published": "2026-12-28T12:00:00.000Z",
       "topic": "Vulnerability"
-    },
-    {
-      "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
-      "url": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
-      "source": "securityweek",
-      "published": "2026-12-28T09:57:23.000Z",
-      "topic": "News"
-    },
-    {
-      "title": "Blackboard Breach Triggers Global Learning Platform Outage",
-      "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
-      "source": "securityweek",
-      "published": "2026-12-28T09:04:53.000Z",
-      "topic": "Breach"
     },
     {
       "title": "Exposed servers reveal how AI agents are going after the US government",
