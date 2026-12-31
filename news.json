@@ -1,7 +1,49 @@
 {
   "version": 1,
-  "updated": "2026-12-31T12:10:03.087Z",
+  "updated": "2026-12-31T15:10:03.006Z",
   "items": [
+    {
+      "title": "Zoho confirms data breach after hackers compromise employee accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+      "source": "bleepingcomputer",
+      "published": "2026-12-31T14:45:30.000Z",
+      "topic": "Breach"
+    },
+    {
+      "title": "Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand",
+      "url": "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom",
+      "source": "therecord",
+      "published": "2026-12-31T14:37:00.000Z",
+      "topic": "Breach"
+    },
+    {
+      "title": "France pulls the plug on state websites amid ‘unprecedented’ hacks",
+      "url": "https://therecord.media/france-cyberattacks-website-offline",
+      "source": "therecord",
+      "published": "2026-12-31T14:15:00.000Z",
+      "topic": "News"
+    },
+    {
+      "title": "How to decide what to patch in a same-day exploitation era",
+      "url": "https://cyberscoop.com/how-to-prioritize-vulnerability-patching-same-day-exploitation-2027/",
+      "source": "cyberscoop",
+      "published": "2026-12-31T14:00:00.000Z",
+      "topic": "Vulnerability"
+    },
+    {
+      "title": "Spanish soccer federation hit by cyberattack ahead of winter transfer window",
+      "url": "https://therecord.media/spain-football-rfef-cyberattack",
+      "source": "therecord",
+      "published": "2026-12-31T13:15:00.000Z",
+      "topic": "News"
+    },
+    {
+      "title": "European banks shut off online services as cyberattacks surge",
+      "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+      "source": "therecord",
+      "published": "2026-12-31T11:00:00.000Z",
+      "topic": "News"
+    },
     {
       "title": "The velocity gap: AI’s cybersecurity risk is hiding in plain sight",
       "url": "https://cyberscoop.com/ai-velocity-gap-legacy-tech-post-quantum-cryptography-cisco-op-ed/",
@@ -43,13 +85,6 @@
       "source": "bleepingcomputer",
       "published": "2026-12-31T08:15:23.000Z",
       "topic": "Vulnerability"
-    },
-    {
-      "title": "European banks shut off online services as cyberattacks surge",
-      "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
-      "source": "therecord",
-      "published": "2026-12-31T00:00:00.000Z",
-      "topic": "News"
     },
     {
       "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
@@ -255,27 +290,6 @@
       "topic": "News"
     },
     {
-      "title": "Wyoming latest state to declare state of emergency after series of cyber intrusions",
-      "url": "https://therecord.media/wyoming-state-government-cyberattacks",
-      "source": "therecord",
-      "published": "2026-12-29T21:19:00.000Z",
-      "topic": "News"
-    },
-    {
-      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
-      "source": "bleepingcomputer",
-      "published": "2026-12-29T20:36:45.000Z",
-      "topic": "Vulnerability"
-    },
-    {
-      "title": "Sony notifies players their data may be used for AI training, months after changing privacy policy",
-      "url": "https://therecord.media/playstation-privacy-policy-ai",
-      "source": "therecord",
-      "published": "2026-12-29T19:45:00.000Z",
-      "topic": "AI"
-    },
-    {
       "title": "[Control systems] Hitachi security advisory (AV26-1307)",
       "url": "https://cyber.gc.ca/en/alerts-advisories/control-systems-hitachi-security-advisory-av26-1307",
       "source": "cccs",
@@ -301,13 +315,6 @@
       "url": "https://cyberscoop.com/anthropic-removes-system-fingerprinting-check-claude-apps-apology/",
       "source": "cyberscoop",
       "published": "2026-12-29T17:34:19.000Z",
-      "topic": "News"
-    },
-    {
-      "title": "Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty",
-      "url": "https://therecord.media/starlink-hack-vienna-students",
-      "source": "therecord",
-      "published": "2026-12-29T16:45:00.000Z",
       "topic": "News"
     },
     {
@@ -379,13 +386,6 @@
       "source": "cccs",
       "published": "2026-12-24T15:39:41.000Z",
       "topic": "Vulnerability"
-    },
-    {
-      "title": "House leaders press financial industry on quantum-era encryption",
-      "url": "https://cyberscoop.com/house-leaders-press-financial-industry-on-quantum-era-encryption/",
-      "source": "cyberscoop",
-      "published": "2026-12-23T18:15:10.000Z",
-      "topic": "News"
     },
     {
       "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
