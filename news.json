@@ -1,7 +1,35 @@
 {
   "version": 1,
-  "updated": "2026-12-31T09:10:02.969Z",
+  "updated": "2026-12-31T12:10:03.087Z",
   "items": [
+    {
+      "title": "The velocity gap: AI’s cybersecurity risk is hiding in plain sight",
+      "url": "https://cyberscoop.com/ai-velocity-gap-legacy-tech-post-quantum-cryptography-cisco-op-ed/",
+      "source": "cyberscoop",
+      "published": "2026-12-31T11:00:00.000Z",
+      "topic": "AI"
+    },
+    {
+      "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+      "url": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
+      "source": "securityweek",
+      "published": "2026-12-31T10:47:21.000Z",
+      "topic": "News"
+    },
+    {
+      "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+      "url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+      "source": "securityweek",
+      "published": "2026-12-31T10:30:44.000Z",
+      "topic": "Vulnerability"
+    },
+    {
+      "title": "Zoho Customer Data Exfiltrated in Social Engineering Attack",
+      "url": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/",
+      "source": "securityweek",
+      "published": "2026-12-31T10:11:07.000Z",
+      "topic": "Phishing and fraud"
+    },
     {
       "title": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
       "url": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/",
@@ -10,11 +38,18 @@
       "topic": "AI"
     },
     {
-      "title": "Vim flaw lets a crafted text file run commands when opened",
+      "title": "New Vim flaw allows Linux, macOS command execution when opening files",
       "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
       "source": "bleepingcomputer",
       "published": "2026-12-31T08:15:23.000Z",
       "topic": "Vulnerability"
+    },
+    {
+      "title": "European banks shut off online services as cyberattacks surge",
+      "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+      "source": "therecord",
+      "published": "2026-12-31T00:00:00.000Z",
+      "topic": "News"
     },
     {
       "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
@@ -290,13 +325,6 @@
       "topic": "Vulnerability"
     },
     {
-      "title": "Testing environment for two AI models penetrated by attacker, Google says",
-      "url": "https://therecord.media/google-gemini-cyberattack-ai",
-      "source": "therecord",
-      "published": "2026-12-29T15:45:00.000Z",
-      "topic": "AI"
-    },
-    {
       "title": "Hackers breached Citrix’s cloud service for managing work devices",
       "url": "https://cyberscoop.com/citrix-endpoint-management-cloud-breach-cve-2026-90436-apache-axis/",
       "source": "cyberscoop",
@@ -311,20 +339,6 @@
       "topic": "Vulnerability"
     },
     {
-      "title": "CISO Conversations: James Blake, CISO of CISOs",
-      "url": "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/",
-      "source": "securityweek",
-      "published": "2026-12-29T13:02:30.000Z",
-      "topic": "News"
-    },
-    {
-      "title": "Red Hat Investigating Ansible Galaxy Hack",
-      "url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
-      "source": "securityweek",
-      "published": "2026-12-29T13:00:19.000Z",
-      "topic": "News"
-    },
-    {
       "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
       "source": "cisa",
@@ -337,13 +351,6 @@
       "source": "cyberscoop",
       "published": "2026-12-29T11:00:00.000Z",
       "topic": "News"
-    },
-    {
-      "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
-      "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
-      "source": "securityweek",
-      "published": "2026-12-29T10:50:00.000Z",
-      "topic": "Vulnerability"
     },
     {
       "title": "Google is putting crypto-cracking guardrails on Gemini",
@@ -379,13 +386,6 @@
       "source": "cyberscoop",
       "published": "2026-12-23T18:15:10.000Z",
       "topic": "News"
-    },
-    {
-      "title": "Palo Alto Networks to buy offensive AI security startup Terra Security",
-      "url": "https://cyberscoop.com/palo-alto-networks-to-acquire-terra-security-agentic-offensive-ai/",
-      "source": "cyberscoop",
-      "published": "2026-12-23T16:55:31.000Z",
-      "topic": "AI"
     },
     {
       "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
