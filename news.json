@@ -1,7 +1,28 @@
 {
   "version": 1,
-  "updated": "2026-12-31T18:10:03.069Z",
+  "updated": "2026-12-31T21:10:03.157Z",
   "items": [
+    {
+      "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+      "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+      "source": "bleepingcomputer",
+      "published": "2026-12-31T20:56:54.000Z",
+      "topic": "AI"
+    },
+    {
+      "title": "First-known exploit chain against Apple’s iOS 27 has some unusual features",
+      "url": "https://cyberscoop.com/d0wnp0ur-ios-27-safari-exploit-kit-active-attacks-iverify/",
+      "source": "cyberscoop",
+      "published": "2026-12-31T18:34:16.000Z",
+      "topic": "Vulnerability"
+    },
+    {
+      "title": "Halo security advisory (AV26-1308) - Update 1",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/halo-security-advisory-av26-1308",
+      "source": "cccs",
+      "published": "2026-12-31T18:08:10.000Z",
+      "topic": "Vulnerability"
+    },
     {
       "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
       "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
@@ -50,6 +71,13 @@
       "source": "therecord",
       "published": "2026-12-31T13:15:00.000Z",
       "topic": "News"
+    },
+    {
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "source": "cisa",
+      "published": "2026-12-31T12:00:00.000Z",
+      "topic": "Vulnerability"
     },
     {
       "title": "European banks shut off online services as cyberattacks surge",
@@ -220,20 +248,6 @@
       "topic": "Breach"
     },
     {
-      "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
-      "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
-      "source": "bleepingcomputer",
-      "published": "2026-12-30T12:51:52.000Z",
-      "topic": "Vulnerability"
-    },
-    {
-      "title": "Halo security advisory (AV26-1308)",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/halo-security-advisory-av26-1308",
-      "source": "cccs",
-      "published": "2026-12-30T12:44:27.000Z",
-      "topic": "Vulnerability"
-    },
-    {
       "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
       "source": "cisa",
@@ -372,13 +386,6 @@
       "source": "cisa",
       "published": "2026-12-28T12:00:00.000Z",
       "topic": "Vulnerability"
-    },
-    {
-      "title": "Exposed servers reveal how AI agents are going after the US government",
-      "url": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/",
-      "source": "cyberscoop",
-      "published": "2026-12-24T18:55:23.000Z",
-      "topic": "Breach"
     },
     {
       "title": "Grafana security advisory (AV26-1303)",
