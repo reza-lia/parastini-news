@@ -1,7 +1,21 @@
 {
   "version": 1,
-  "updated": "2026-12-31T06:10:03.047Z",
+  "updated": "2026-12-31T09:10:02.969Z",
   "items": [
+    {
+      "title": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
+      "url": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/",
+      "source": "securityweek",
+      "published": "2026-12-31T08:33:19.000Z",
+      "topic": "AI"
+    },
+    {
+      "title": "Vim flaw lets a crafted text file run commands when opened",
+      "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+      "source": "bleepingcomputer",
+      "published": "2026-12-31T08:15:23.000Z",
+      "topic": "Vulnerability"
+    },
     {
       "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
       "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
@@ -227,13 +241,6 @@
       "topic": "AI"
     },
     {
-      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
-      "source": "bleepingcomputer",
-      "published": "2026-12-29T19:17:32.000Z",
-      "topic": "Vulnerability"
-    },
-    {
       "title": "[Control systems] Hitachi security advisory (AV26-1307)",
       "url": "https://cyber.gc.ca/en/alerts-advisories/control-systems-hitachi-security-advisory-av26-1307",
       "source": "cccs",
@@ -336,13 +343,6 @@
       "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
       "source": "securityweek",
       "published": "2026-12-29T10:50:00.000Z",
-      "topic": "Vulnerability"
-    },
-    {
-      "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
-      "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
-      "source": "securityweek",
-      "published": "2026-12-29T10:25:43.000Z",
       "topic": "Vulnerability"
     },
     {
