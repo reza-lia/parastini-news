@@ -1,7 +1,21 @@
 {
   "version": 1,
-  "updated": "2026-12-31T15:10:03.006Z",
+  "updated": "2026-12-31T18:10:03.069Z",
   "items": [
+    {
+      "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+      "source": "bleepingcomputer",
+      "published": "2026-12-31T16:14:11.000Z",
+      "topic": "Breach"
+    },
+    {
+      "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+      "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+      "source": "bleepingcomputer",
+      "published": "2026-12-31T15:49:47.000Z",
+      "topic": "Breach"
+    },
     {
       "title": "Zoho confirms data breach after hackers compromise employee accounts",
       "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
@@ -241,13 +255,6 @@
       "topic": "AI"
     },
     {
-      "title": "Coinbase says Christmas Day hack didn't affect customer funds",
-      "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
-      "source": "bleepingcomputer",
-      "published": "2026-12-30T09:16:32.000Z",
-      "topic": "News"
-    },
-    {
       "title": "Oscar Health Data Breaches Impact 8.1 Million People",
       "url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
       "source": "securityweek",
@@ -266,13 +273,6 @@
       "url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
       "source": "securityweek",
       "published": "2026-12-30T08:22:42.000Z",
-      "topic": "Vulnerability"
-    },
-    {
-      "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
-      "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
-      "source": "bleepingcomputer",
-      "published": "2026-12-30T08:14:11.000Z",
       "topic": "Vulnerability"
     },
     {
