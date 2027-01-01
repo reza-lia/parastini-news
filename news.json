@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2027-01-01T09:10:03.135Z",
+  "updated": "2027-01-01T12:10:03.053Z",
   "items": [
     {
       "title": "Virginia declares state of emergency over escalating AI cyberattacks",
@@ -407,13 +407,6 @@
       "source": "krebs",
       "published": "2026-12-21T23:05:56.000Z",
       "topic": "News"
-    },
-    {
-      "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
-      "source": "cisa",
-      "published": "2026-12-18T12:00:00.000Z",
-      "topic": "Vulnerability"
     }
   ]
 }
